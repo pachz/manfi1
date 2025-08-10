@@ -103,7 +103,7 @@ class rColor
 		}
 		
 		body {
-		  background: <?= rColor::generate(true, 0.3) ?>;
+		  background: <?= rColor::generate(true, 0.4) ?>;
 		  position: relative;
 		}
 		
@@ -216,7 +216,7 @@ class rColor
 		  margin-right: 3px;
 		}
 		.player__prev:hover {
-		  background: #D7DCE2;
+		  background: #E2E6EB;
 		}
 		.player__prev:hover svg {
 		  fill: #fff;
@@ -238,7 +238,7 @@ class rColor
 		  position: relative;
 		}
 		.player__play:hover {
-		  background: #D7DCE2;
+		  background: #E2E6EB;
 		}
 		.player__play:hover svg {
 		  fill: #fff;
@@ -270,13 +270,13 @@ class rColor
 		  margin-left: -8px;
 		}
 		.player__next:hover {
-		  background: #D7DCE2;
+		  background: #E2E6EB;
 		}
 		.player__next:hover svg {
 		  fill: #fff;
 		}
 		.player__timeline {
-		  background: #fff6fb;
+		  background: #FFF9FC;
 		  height: 95px;
 		  border-radius: 15px;
 		  position: absolute;
@@ -296,7 +296,7 @@ class rColor
 		          justify-content: center;
 		}
 		.player__timelineBar {
-		  background: #E7E7E7;
+		  background: #F1F1F1;
 		  width: 95%;
 		  height: 4px;
 		  border-radius: 15px;
@@ -310,7 +310,7 @@ class rColor
 		  border-radius: 15px;
 		  width: 0;
 		  height: 100%;
-		  background: #fd6d94;
+		  background: #FE85A6;
 		}
 		.player__author {
 		  line-height: 1;
